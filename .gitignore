@@ -1,0 +1,20 @@
+# PyTorch Weights
+*.pth
+*.pt
+*.bin
+
+# Datasets
+*.json
+*.txt
+*.csv
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# IDEs and Environments
+.vscode/
+.idea/
+.ipynb_checkpoints/
+venv/
+env/
